@@ -1,3 +1,4 @@
 =Welcome to the DemiMot main wiki!=
 The main thing
+
 [[another page]]
